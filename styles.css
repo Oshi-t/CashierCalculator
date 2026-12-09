@@ -115,3 +115,8 @@ button:hover {
         box-sizing: border-box;
     }
 }
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+}
