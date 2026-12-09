@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashier Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Cashier Calculator</h1>
+
+    <div class="container">
+
+        <!-- Admin Section -->
+        <section class="section">
+            <h2>Admin</h2>
+
+            <h3>Add New Product</h3>
+            <input type="text" id="newProduct" placeholder="Enter product name">
+            <button id="addProductBtn">Add Product</button>
+
+            <h3>Set Product Price</h3>
+            <select id="adminProduct">
+                <option value="">Select Product</option>
+            </select>
+
+            <input type="number" id="productPrice" placeholder="Enter price" min="0" step="0.01">
+            <button id="setPriceBtn">Set Price</button>
+        </section>
+
+        <!-- Checkout Section -->
+        <section class="section">
+            <h2>Checkout</h2>
+
+            <button id="newTransactionBtn">New Transaction</button>
+
+            <h3>Select Product</h3>
+            <select id="checkoutProduct">
+                <option value="">Select Product</option>
+            </select>
+
+            <h3>Unit</h3>
+            <input type="text" id="unit" value="0" readonly>
+
+            <div class="number-buttons">
+                <button class="numberBtn">1</button>
+                <button class="numberBtn">2</button>
+                <button class="numberBtn">3</button>
+                <button class="numberBtn">4</button>
+                <button class="numberBtn">5</button>
+                <button class="numberBtn">6</button>
+                <button class="numberBtn">7</button>
+                <button class="numberBtn">8</button>
+                <button class="numberBtn">9</button>
+            </div>
+
+            <button id="addToCartBtn">Add to Cart</button>
+
+            <h3>Shopping Cart</h3>
+            <ul id="cartList"></ul>
+
+            <button id="payBtn">Pay</button>
+        </section>
+
+        <!-- Receipt Section -->
+        <section class="section">
+            <h2>Receipt</h2>
+            <div id="receipt">
+                <p>No receipt available.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

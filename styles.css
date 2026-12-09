@@ -1,0 +1,117 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    min-height: 400px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 20px;
+    color: #444;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #2878c8;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px 2px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #185a9d;
+}
+
+.number-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 10px 0;
+}
+
+.number-buttons button {
+    font-size: 18px;
+    padding: 15px;
+}
+
+#newTransactionBtn {
+    background-color: #269447;
+    width: 100%;
+}
+
+#addToCartBtn {
+    width: 100%;
+}
+
+#payBtn {
+    background-color: #269447;
+    width: 100%;
+    margin-top: 15px;
+}
+
+#cartList {
+    padding-left: 20px;
+}
+
+#receipt {
+    background-color: #fafafa;
+    border: 1px dashed #999;
+    padding: 15px;
+    min-height: 150px;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .section {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+}
